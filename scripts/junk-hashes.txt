@@ -1,0 +1,7 @@
+# known junk files served to scrapers instead of actual content
+# format: md5hash  # site — what it is
+# add new entries when you catch a scraper eating a logo/card instead of the target image
+
+46ec8349d0797240b5f2e6fdb47aee14  # caida.org — social card og:image (1200x627) served for all caida.org subpages
+ae0fda819bd640cded44232c583e7f7d  # web.archive.org — Wayback Machine toolbar logo (200x71)
+0916ee06cf31175735a2b1ef22930c17  # collection.sciencemuseumgroup.org.uk — smgco-default.png (777KB fallback placeholder served when object has no image or scraper hits og:image)
